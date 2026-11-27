@@ -3,13 +3,14 @@
 	"properties": {
 		"trustModeClaimForMi": {
 			"value": "Disabled",
-			"editable": true
+			"editable": true,
+			"isExplicitlySet": false
 		}
 	},
 	"location": "westus",
 	"identity": {
 		"type": "SystemAssigned",
-		"principalId": "bd5a9407-5c10-4187-9ad1-0ba57d016b4c",
+		"principalId": "44e5946a-b398-4d7d-a8dc-c736455b5a07",
 		"tenantId": "cc28633f-12b8-46cb-bc15-951dae239b4d"
 	}
 }
